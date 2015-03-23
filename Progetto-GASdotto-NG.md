@@ -32,14 +32,14 @@
 ## Struttura menu (bozza)
 * Home
 * Dati personali
-* * Dati anagrafici
-* * Movimenti contabili
-* * Storico prenotazioni (per Fornitore)
+    * Dati anagrafici
+    * Movimenti contabili
+    * Storico prenotazioni (per Fornitore)
 * Gestione utenti
-* * Inserimento
-* * Aggiornamento
-* * Interrogazioni
-* * Elenchi
+    * Inserimento
+    * Aggiornamento
+    * Interrogazioni
+    * Elenchi
 * Gestione fornitori
 * * Inserimento
 * * Aggiornamento
