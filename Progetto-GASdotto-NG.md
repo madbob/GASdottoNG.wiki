@@ -1,18 +1,19 @@
 ## Tool di progettazione e gestione del progetto
-* 	Github (bug tracking, versioning)
+*** 	Github (bug tracking, versioning)**
 
 ## Linguaggio
-* 	PHP, JavaScript, Ajax
+*** 	PHP, JavaScript, Ajax**
 
 ## Framework di sviluppo:
-* 	Laravel + Bootstrap
+*** 	Laravel + Bootstrap**
 * 	Jquery
 * 	openua
 * 	http://framework.zend.com/ (PHP)
 * 	http://www.yiiframework.com/ (PHP)
 
 ## DBMS
-* 	MySQL
+*** 	MySQL**
+*       Query language
 
 ## Documentazione
 *	Doxygen, phpdoc
@@ -23,7 +24,7 @@
 *       Gestione errori
 
 ## Next steps:
-* 	Completare datamodel: PC
+* 	Completare datamodel: Pier Carlo
 * 	Ok su framework: Riccardo
 * 	Scheletro progetto su Laravel/github: Bob
 
