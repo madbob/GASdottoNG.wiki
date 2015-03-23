@@ -41,26 +41,26 @@
     * Interrogazioni
     * Elenchi
 * Gestione fornitori
-* * Inserimento
-* * Aggiornamento
-* * Interrogazioni
-* * Listini
-* * Tabelle Categorie e UM
+    * Inserimento
+    * Aggiornamento
+    * Interrogazioni
+    * Listini
+    * Tabelle Categorie e UM
 * Ordini
-* * Nuovo ordine
-* * Situazione e aggiornamento
-* * Report
-* * Consegne
+    * Nuovo ordine
+    * Situazione e aggiornamento
+    * Report
+    * Consegne
 * Prenotazioni
 * Gestione contabile
-* * Tipi movimento
-* * Nuovo movimento
-* * Ricerca e aggiornamento
-* * Aggiornamento saldi e chiusura periodi
+    * Tipi movimento
+    * Nuovo movimento
+    * Ricerca e aggiornamento
+    * Aggiornamento saldi e chiusura periodi
 * Gestione GAS
-* * Dati generali
-* * Link e contenuti
-* * Importazione dati
-* * Statistiche
-* * Log
-•	Messaggi, notifiche, news
+    * Dati generali
+    * Link e contenuti
+    * Importazione dati
+    * Statistiche
+    * Log
+* Messaggi, notifiche, news
