@@ -2,14 +2,12 @@
 * 	Github (bug tracking, versioning)
 
 ## Linguaggio
-* 	PHP, JavaScript, Ajax
+* 	Server: PHP
+*       Client: JavaScript
 
 ## Framework di sviluppo:
-* 	Laravel + Bootstrap
-* 	Jquery
-* 	openua
-* 	http://framework.zend.com/ (PHP)
-* 	http://www.yiiframework.com/ (PHP)
+* 	Server: Laravel
+*       Client: Angular + Bootstrap
 
 ## DBMS
 * 	MySQL
