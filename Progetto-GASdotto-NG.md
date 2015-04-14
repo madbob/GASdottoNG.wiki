@@ -14,19 +14,19 @@
 *       Query language
 
 ## Documentazione
-*	Doxygen, phpdoc
+*	Modulo di Laravel
 
 ## Funzioni base
-* 	Profilazione utenti
-* 	Logging
-*       Gestione errori
+* 	Profilazione utenti: Laravel
+* 	Logging ?
+*       Gestione errori ?
 
 ## Next steps:
-* 	Completare datamodel: Pier Carlo
-* 	Ok su framework: Riccardo
-* 	Scheletro progetto su Laravel/github: Bob
+* 	Discussione datamodel
+* 	Definizione di massima delle funzioni utente
+* 	Scheletro progetto su Laravel/github: Bob + Maurizio
 
-## Prossima riunione: 14/4/2015
+## Prossima riunione: 11/5/2015
 
 ## Struttura menu (bozza)
 * Home
