@@ -11,10 +11,10 @@
 
 ## DBMS
 * 	MySQL
-*       Query language
+*       Query language ?
 
 ## Documentazione
-*	Modulo di Laravel
+*	Laravel
 
 ## Funzioni base
 * 	Profilazione utenti: Laravel
