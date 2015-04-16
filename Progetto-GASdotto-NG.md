@@ -2,9 +2,13 @@
 * 	Github (bug tracking, versioning)
 
 ## Architettura generale
-* 	Server: 
-        * esegue tutte le elaborazioni
-
+* Server
+    * Esegue tutte le elaborazioni e le operazioni sul DB
+    * Fornisce al client i template html
+    * Risponde alle richieste di dati del client
+* Client
+    * Gestisce la presentazione dei menu e dei dati; da confermare la struttura grafica dell'interfaccia
+    * Gestisce l'acquisizione e la validazione dei dati
 
 ## Linguaggio
 * 	Server: PHP
