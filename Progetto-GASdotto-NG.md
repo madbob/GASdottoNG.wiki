@@ -1,5 +1,5 @@
 ## Tool di progettazione e gestione del progetto
-* 	Github (bug tracking, versioning)
+* Github (bug tracking, versioning)
 
 ## Architettura generale
 * Server
@@ -11,29 +11,28 @@
     * Gestisce l'acquisizione e la validazione dei dati
 
 ## Linguaggio
-* 	Server: PHP
-*       Client: JavaScript
+* Server: PHP
+* Client: JavaScript
 
 ## Framework di sviluppo:
-* 	Server: Laravel
-*       Client: Angular + Bootstrap
+* Server: Laravel
+* Client: Angular + Bootstrap
 
 ## DBMS
-* 	MySQL
-*       Query language ?
+* MySQL
 
 ## Documentazione
-*	Laravel
+* Laravel
 
 ## Funzioni base
-* 	Profilazione utenti: Laravel
-* 	Logging ?
-*       Gestione errori ?
+* Profilazione utenti: Laravel
+* Logging ?
+* Gestione errori ?
 
 ## Next steps:
-* 	Discussione datamodel
-* 	Definizione di massima delle funzioni utente
-* 	Scheletro progetto su Laravel/github: Bob + Maurizio
+* Discussione datamodel
+* Definizione di massima delle funzioni utente
+* Scheletro progetto su Laravel/github: Bob + Maurizio
 
 ## Prossima riunione: 11/5/2015
 
