@@ -1,6 +1,11 @@
 ## Tool di progettazione e gestione del progetto
 * 	Github (bug tracking, versioning)
 
+## Architettura generale
+* 	Server: 
+        * esegue tutte le elaborazioni
+
+
 ## Linguaggio
 * 	Server: PHP
 *       Client: JavaScript
