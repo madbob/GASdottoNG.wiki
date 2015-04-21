@@ -18,21 +18,18 @@
 * Server: Laravel
 * Client: Angular + Bootstrap
 
-## DBMS
-* MySQL
-
 ## Documentazione
 * Laravel
 
 ## Funzioni base
 * Profilazione utenti: Laravel
-* Logging ?
+* Logging: integrato in Laravel - http://laravel.com/docs/5.0/errors
 * Gestione errori ?
 
 ## Next steps:
 * Discussione datamodel
 * Definizione di massima delle funzioni utente
-* Scheletro progetto su Laravel/github: Bob + Maurizio
+* Scheletro progetto su Laravel/GitHub: Bob + Maurizio
 
 ## Prossima riunione: 11/5/2015
 
